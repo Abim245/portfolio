@@ -267,7 +267,7 @@ export default function Home() {
           </div>
         </div>
         <p className="border-t border-white/5 py-6 text-center text-xs text-slate-500">
-          © {new Date().getFullYear()} {me.name} {me.surname}. All rights reserved.
+          {new Date().getFullYear()} {me.name} {me.surname}. All rights reserved.
         </p>
       </section>
     </main>
