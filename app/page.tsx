@@ -1,5 +1,6 @@
 import { Mail, ArrowUpRight, Download, Code2, Rocket, Globe, GraduationCap } from "lucide-react";
 import Image from "next/image";
+import Year from "./year";
 // ---- Edit your details here ----
 const me = {
   name: "Binta",
@@ -267,8 +268,7 @@ export default function Home() {
           </div>
         </div>
         <p className="border-t border-white/5 py-6 text-center text-xs text-slate-500">
-          {new Date().getFullYear()} {me.name} {me.surname}. All rights reserved.
-        </p>
+          © <Year /> {me.name} {me.surname}. All rights reserved.        </p>
       </section>
     </main>
   );
